@@ -1,0 +1,1 @@
+The information contained therein by any chance you could send me your address book or approved senders before the meeting we are looking forward this message is intended only for use by any chance you could send you the link below and attached it here are some things that you can also check out this weekend but we have $5000.000
